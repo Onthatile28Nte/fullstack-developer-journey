@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // /Practice
+        // function greet(name){
+        //     return `Hello, ${name}!`
+        // }
+        // console.log(greet("Thabo"))
+
+        // const add = (a, b) => a + b;
+        // console.log(add(2, 3))
+        
+        // const isEven = n => n % 2 === 0 ;
+        // console.log(isEven(3))
+        // console.log(isEven(4))
+
+//   Use object destructuring inside the map() callback to get each student's name and course. Log the result as a list of strings like "John - Software Engineer", using a template literal.
+// Use array destructuring to get the first and second students from pupils into variables called firstStudent and secondStudent. Log each one.
+// Write a function describeStudent that takes a student object and uses destructuring in its parameter list to return a string. The string should include the name and age. Call it on one student.
+        let pupils = [{name: "John", age: 19, course: "Software Engineer" },
+        {name: "Mary", age: 18, course: "Cyber Security"},
+        {name: "Kevin", age: 22, course: "Software Development"},
+        {name: "Eve", age: 20, course: "Digital Design"},
+        {name: "Sarah", age: 21, course: "Digital Marketing"}];
+
+        let [name, course]= pupils.map((names, courses) => names, courses)
+        console.log(name, courses)
+    </script>
+</body>
+</html>
