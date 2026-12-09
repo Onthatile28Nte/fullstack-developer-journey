@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let x;
+        const num = 5;
+
+        x = num.toString();
+        // To get the length of a number
+        x = num.toString().length;
+        // This gives two numbers after a decimal point
+        x = num.toFixed(2); // 5.00
+        // This gives two numbers in total
+        x = num.toPrecision(2);
+        x = num.toExponential(2);
+        // This is if you are in a different location
+        x = num.toLocaleString('ar-EG'); // 5 in Eygpt
+        x = num.valueOf();
+        // Largets possible number to get
+        x = Number.MAX_VALUE;
+        x = Number.MIN_VALUE;
+
+
+
+        console.log(x);
+    </script>   
+</body>
+</html>

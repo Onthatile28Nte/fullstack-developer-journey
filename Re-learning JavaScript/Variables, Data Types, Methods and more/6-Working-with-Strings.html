@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       let x;
+    const name = 'John';
+    const age = 20;
+    
+    x = 'My name is ' + name + ' and I am ' + age + ' years old';
+    // Template literals
+    x = `Hi, my name is ${name} and I am ${age} years old`;
+    // String Properties and Methods
+    const s = 'Hello World';
+
+    x = s.length;
+    // Access value by key
+    x = s[1] // e
+    // Access methods of objects
+    x = s.__proto__
+
+    x = s.toUpperCase();
+    x = s.toLowerCase();
+    x = s.charAt(4);
+    x = s.indexOf('d');
+    x = s.substring(0, 4); // exclusive
+    x = s.substring(2, 5); // llo
+    x = s.substring(7); // orld //gets everything from 7 index till the end
+    x = s.slice(-11, -6);// Hello// inclusive // the difference is that you can start at the end using negative numbers
+    x = s.trim(); //gets rid of whitespace at the end or beginning of words
+    x = s.replace('Hello', 'My')
+    x = s.includes('H')
+    x = s.valueOf(); // This returns the primitive value of variable
+    x = s.split(' ')
+
+    // Capitalize challenge
+    // developer = Developer
+    // Solution 1: This is done my way
+    const myString = 'developer';
+    a = myString.charAt(0);
+    b = a.toUpperCase();
+    c = myString.substring(1, 9)
+    d = b+c
+    console.log(d);
+    // Solution 2: More efficient way
+    const myNewString = myString[0].toUpperCase() + myString.substring(1);
+    console.log(myNewString);
+    </script>
+</body>
+</html>
