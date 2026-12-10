@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let d;
+
+        d = new Date();
+        
+        d = new Date(2021, 2, 10, 11, 24, 4) // This format months are 0 indexed
+        d = new Date('2022-07-21') // Using string format the months are correctly displayed
+        d = new Date('2003/12/28 12:30:5');
+        d =  Date.now(); // miliseconds 
+        d = new Date('2003/11/11 12:30:5')
+        d = new Date(1068546605000);
+        d = Math.floor(new Date().getTime() / 1000); // timestamp in seconds
+        d = new Date();
+        d = d.getTime();
+        console.log(d);
+    </script>
+</body>
+</html>
